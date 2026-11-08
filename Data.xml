@@ -2256,7 +2256,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate Restart="Explorer">
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer" Value="EnableAutoTray" Type="REG_DWORD" Data="0"/>
 			</Activate>
@@ -2274,7 +2274,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer" Value="EnableAutoTray" Type="REG_DWORD" Data="0"/>
 			</Activate>
@@ -2310,7 +2310,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			  <ExplorerNotify Type="Custom" msg="1A" lParam="TraySettings"/>
@@ -2320,7 +2320,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			  <ExplorerNotify Type="Custom" msg="1A" lParam="TraySettings"/>
@@ -2345,7 +2345,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2354,7 +2354,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Activate>
@@ -2508,7 +2508,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			  <ExplorerNotify Type="Custom" msg="1A" lParam="TraySettings"/>
@@ -2518,7 +2518,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			  <ExplorerNotify Type="Custom" msg="1A" lParam="TraySettings"/>
@@ -2543,7 +2543,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2552,7 +2552,7 @@
 			<Applicable>
 			  <RegExist Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Applicable>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="MMTaskbarGlomLevel" Type="REG_DWORD" Data="2"/>
 			</Activate>
@@ -2716,7 +2716,7 @@
 			</Activate>
 		  </True>
 		  <False>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能被禁用！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能被禁用！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSizeMove" Type="REG_DWORD" Data="1"/>
 			  <RegDelete Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="LockTaskbar" SkipError="2"/>
@@ -2741,7 +2741,7 @@
 			</Activate>
 		  </True>
 		  <False>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能被禁用！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能被禁用！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSizeMove" Type="REG_DWORD" Data="1"/>
 			  <RegDelete Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="LockTaskbar" SkipError="2"/>
@@ -2759,7 +2759,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSmallIcons" Type="REG_DWORD" Data="1"/>
 			  <ExplorerNotify Type="Custom" msg="1A" lParam="TraySettings"/>
@@ -2779,7 +2779,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSmallIcons" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2787,6 +2787,46 @@
 		  <False>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSmallIcons" Type="REG_DWORD" Data="0"/>
+			</Activate>
+		  </False>
+		</Default>
+	  </Item>
+
+	  <Item Type="CheckBox" Name="#在任务栏右键菜单中显示“结束任务”（by 726b2d54）">
+		<Applicable>
+		  <FileVersion FilePath="%SystemRoot%\System32\DeveloperOptionsSettingsHandlers.dll" Compare=">">10.0.22621.2000</FileVersion>
+		</Applicable>
+		<Current>
+		  <State>
+			<Applicable>
+			  <RegExist Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask" Type="REG_DWORD" Data="1"/>
+			</Applicable>
+		  </State>
+		  <True>
+			<Activate>
+			  <RegWrite Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask" Type="REG_DWORD" Data="1"/>
+			</Activate>
+		  </True>
+		  <False>
+			<Activate>
+			  <RegDelete Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask"/>
+			</Activate>
+		  </False>
+		</Current>
+		<Default>
+		  <State>
+			<Applicable>
+			  <RegExist Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask" Type="REG_DWORD" Data="1"/>
+			</Applicable>
+		  </State>
+		  <True>
+			<Activate>
+			  <RegWrite Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask" Type="REG_DWORD" Data="1"/>
+			</Activate>
+		  </True>
+		  <False>
+			<Activate>
+			  <RegDelete Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings" Value="TaskbarEndTask"/>
 			</Activate>
 		  </False>
 		</Default>
@@ -2870,7 +2910,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。Win10用户可忽略此提示。</Warning>
+			<Warning>#此选项在Win11/Server2025系统上可能需要搭配StartAllBack才能起效。Win10用户可忽略此提示。</Warning>
 			<Activate Restart="Explorer">
 			  <RegWrite Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="ShowSecondsInSystemClock" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2888,7 +2928,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上可能需要搭配StartAllBack才能起效。Win10用户可忽略此提示。</Warning>
+			<Warning>#此选项在Win11/Server2025系统上可能需要搭配StartAllBack才能起效。Win10用户可忽略此提示。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="ShowSecondsInSystemClock" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2912,7 +2952,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在某些版本的Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="IsBatteryPercentageEnabled" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2930,7 +2970,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在某些版本的Win11系统上可能需要搭配StartAllBack才能起效。</Warning>
+			<Warning>#此选项在某些版本的Win11/Server2025系统上可能需要搭配StartAllBack才能起效。</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="IsBatteryPercentageEnabled" Type="REG_DWORD" Data="1"/>
 			</Activate>
@@ -2958,7 +2998,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="DisablePreviewDesktop" Type="REG_DWORD" Data="0"/>
 			  <RegDelete Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSd" SkipError="2"/>
@@ -2985,7 +3025,7 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Warning>#此选项在Win11系统上须搭配StartAllBack才能起效！</Warning>
+			<Warning>#此选项在Win11/Server2025系统上须搭配StartAllBack才能起效！</Warning>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="DisablePreviewDesktop" Type="REG_DWORD" Data="0"/>
 			  <RegDelete Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" Value="TaskbarSd" SkipError="2"/>
@@ -3219,8 +3259,8 @@
 
 	  <Item Type="CheckBox" Name="#Win11隐藏任务栏中的Copilot按钮（by 闰月优葡）">
 		<Applicable>
-		  <OSVersion Compare=">=">10.0.22621</OSVersion>
-		  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\Software\Microsoft\BuildLayers\DesktopEditions" Value="BuildNumber" Type="REG_DWORD" Compare=">=" Data="5867"/>
+		  <FileVersion FilePath="%SystemRoot%\System32\Taskbar.dll" Compare=">=">10.0.22621.3810</FileVersion>
+		  <FileVersion FilePath="%SystemRoot%\explorer.exe" Compare=">=">10.0.22621.3007</FileVersion>
 		</Applicable>
 		<Current>
 		  <State>
@@ -7582,13 +7622,13 @@
 			</Applicable>
 		  </State>
 		  <True>
-			<Activate>
+			<Activate Restart="Explorer">
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg" Type="REG_DWORD" Data="1"/>
 			</Activate>
 		  </True>
 		  <False>
-			<Activate>
-			  <RegDetete Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
+			<Activate Restart="Explorer">
+			  <RegDelete Key="HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
 			</Activate>
 		  </False>
 		</Current>
@@ -7605,7 +7645,7 @@
 		  </True>
 		  <False>
 			<Activate>
-			  <RegDetete Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
+			  <RegDelete Key="HKEY_USERS\DEFAULT\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
 			</Activate>
 		  </False>
 		</Default>
@@ -7622,7 +7662,7 @@
 		  </True>
 		  <False>
 			<Activate>
-			  <RegDetete Key="HKEY_USERS\.DEFAULT\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
+			  <RegDelete Key="HKEY_USERS\.DEFAULT\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" Value="MemCheckBoxInRunDlg"/>
 			</Activate>
 		  </False>
 		</System>
@@ -8539,7 +8579,7 @@
 		</Default>
 	  </Item>
 
-	  <Item Type="CheckBox" Name="#Win11恢复经典样式的右键菜单（by 闰月优葡）">
+	  <Item Type="CheckBox" Name="#*Win11恢复经典样式的右键菜单（by 闰月优葡）">
 		<Applicable>
 		  <OSVersion Compare=">=">10.0.22000</OSVersion>
 		</Applicable>
@@ -8547,11 +8587,21 @@
 		  <State>
 			<Applicable>
 			  <RegExist Key="HKEY_CURRENT_USER\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
+			  <Not>
+				<Or>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				</Or>
+			  </Not>
 			</Applicable>
 		  </State>
 		  <True>
 			<Activate Restart="Explorer">
 			  <RegWrite Key="HKEY_CURRENT_USER\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" SkipError="2"/>
 			</Activate>
 		  </True>
 		  <False>
@@ -8564,11 +8614,21 @@
 		  <State>
 			<Applicable>
 			  <RegExist Key="HKEY_USERS\DEFAULT\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
+			  <Not>
+				<Or>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				</Or>
+			  </Not>
 			</Applicable>
 		  </State>
 		  <True>
 			<Activate>
 			  <RegWrite Key="HKEY_USERS\DEFAULT\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" SkipError="2"/>
 			</Activate>
 		  </True>
 		  <False>
@@ -8581,12 +8641,22 @@
 		  <State>
 			<Applicable>
 			  <RegExist Key="HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
+			  <Not>
+				<Or>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				  <RegExist Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" Value="EnabledState" Type="REG_DWORD" Data="2"/>
+				</Or>
+			  </Not>
 			</Applicable>
 		  </State>
 		  <True>
 			<Activate Restart="Explorer">
 			  <RegWrite Key="HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InProcServer32" Value="" Type="REG_SZ" Data=""/>
 			  <RegDelete Key="HKEY_USERS\.DEFAULT\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\156965516" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\1853201550" SkipError="2"/>
+			  <RegDelete Key="HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\4055089295" SkipError="2"/>
 			</Activate>
 		  </True>
 		  <False>
@@ -24640,7 +24710,7 @@
 	  </Item>
 	</Group>
 
-	<Group Name="文件系统行为调整（by 闰月优葡）">
+	<Group Name="#文件系统行为调整（by 闰月优葡）">
 	  <Item Type="CheckBox" Name="#在NTFS分区上禁用删除通知（关闭SSD的Trim优化）">
 		<Applicable>
 		  <OSVersion Compare=">=">6.1</OSVersion>
